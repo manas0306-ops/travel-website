@@ -9,11 +9,11 @@
 [![Leaflet](https://img.shields.io/badge/Maps-Leaflet.js-199900?logo=leaflet&logoColor=white)](https://leafletjs.com/)
 [![Storage](https://img.shields.io/badge/Storage-localStorage-orange)](#-storage-architecture)
 
-> A production-grade, portfolio-ready travel tech web platform designed to streamline destination discovery, generate dynamic day-by-day itineraries, estimate transparent travel budgets, and provide smart preparation checklists.
+> A production-grade, portfolio-ready travel tech web platform designed to streamline destination discovery, generate dynamic day-by-day itineraries, estimate transparent travel budgets, and provide smart preparation checklists./
 
 ---
 
-## 🌟 Overview
+## 🌟 Overviewb 
 
 this/ 
 
